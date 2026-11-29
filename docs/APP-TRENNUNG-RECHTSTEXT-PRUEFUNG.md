@@ -1,4 +1,6 @@
-# App-Trennung – Rechtstexte zur Freigabe
+# App-Trennung – ursprüngliche Rechtstext-Bestandsaufnahme
+
+**Nachtrag 30.11.2026:** Der Inhaber hat inzwischen den genauen Wortlaut für Plattformhinweis, Ziff. 27/28 und die Streichungen in Ziff. 39 geliefert. Diese sind lokal vorbereitet; siehe `DATENSCHUTZ-DIFF-2026-11-30.md`. Die folgenden Aussagen „noch nicht umgesetzt“ beschreiben die frühere Bestandsaufnahme. AGB unverändert. Veröffentlichung erst nach bestätigter Abschaltung bei Hetzner und Supabase.
 
 Stand 30.11.2026. Keine inhaltlichen Änderungen an AGB oder Datenschutzerklärung vorgenommen. Gemeinsame Header-/Footer-Links wurden wie auf den übrigen Seiten angepasst. Die folgenden Vorschläge sind ausdrücklich noch nicht umgesetzt.
 

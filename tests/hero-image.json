@@ -1,0 +1,22 @@
+{
+  "asset": "/assets/fleetswiss-fahrzeuge-alpen.jpg",
+  "bytes": 265542,
+  "sha256": "80869eb9a4fba6a7107bbaaf823ecbf78feeb0676da022634533b1b1a01a4e28",
+  "pages": [
+    {
+      "page": "index.html",
+      "before": 774149,
+      "after": 66067
+    },
+    {
+      "page": "fr/index.html",
+      "before": 775405,
+      "after": 67323
+    },
+    {
+      "page": "en/index.html",
+      "before": 774094,
+      "after": 66012
+    }
+  ]
+}

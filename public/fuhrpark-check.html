@@ -834,131 +834,7 @@
     header.site .nav-right { display: flex; }
   }
 </style>
-<style>
-
-  /* Systemschrift statt Google Fonts: lädt schneller und es werden keine Daten an Google übertragen (Datenschutz). */
-  .fuhrpark-check {
-    --ink: #0F172A; --ink-2: #334155; --muted: #475569; --line: #E5E7EB;
-    --bg: #F7F8FA; --white: #FFFFFF; --red: #C8102E; --red-dark: #9E0C24;
-    --radius: 16px;
-  }
-  .fuhrpark-check * { box-sizing: border-box; }
-  .fuhrpark-check { margin: 0; background: var(--bg); color: var(--ink);
-    font-family: var(--font);
-    line-height: 1.5; -webkit-font-smoothing: antialiased; }
-  .fuhrpark-check a { color: var(--red); } .fuhrpark-check a:hover { color: var(--red-dark); }
-  .fuhrpark-check h1, .fuhrpark-check h2, .fuhrpark-check h3 { margin: 0; letter-spacing: -0.02em; line-height: 1.15; }
-  .fuhrpark-check p { margin: 0; }
-  .fuhrpark-check .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
-  .fuhrpark-check .section { padding: 88px 0; }
-  .fuhrpark-check .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
-  .fuhrpark-check .lead { font-size: 18px; line-height: 1.6; color: var(--muted); }
-  .fuhrpark-check .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 17px;
-    padding: 16px 28px; border-radius: 12px; border: 0; cursor: pointer; font-family: inherit; }
-  .fuhrpark-check .btn-red { background: var(--red); color: #fff; } .fuhrpark-check .btn-red:hover { background: var(--red-dark); color: #fff; }
-  .fuhrpark-check .btn-ghost { border: 1px solid #475569; color: #fff; } .fuhrpark-check .btn-ghost:hover { color: #fff; border-color: #fff; }
-  .fuhrpark-check .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-  .fuhrpark-check .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
-
-  /* Kopfzeile */
-  .fuhrpark-check header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
-  .fuhrpark-check .nav { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 16px 24px; }
-  .fuhrpark-check .logo { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
-  .fuhrpark-check .logo span { color: var(--red); }
-  .fuhrpark-check .nav nav { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px; font-weight: 500; }
-  .fuhrpark-check .nav nav a { color: var(--ink-2); text-decoration: none; }
-  .fuhrpark-check .nav nav a.btn { color: #fff; padding: 12px 20px; font-size: 15px; }
-
-  /* Hero */
-  .fuhrpark-check .hero { background: var(--ink); color: #fff; }
-  .fuhrpark-check .hero .wrap { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding-top: 96px; padding-bottom: 96px; }
-  .fuhrpark-check .hero-text { flex: 999 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-  .fuhrpark-check .hero .eyebrow { color: #F87171; }
-  .fuhrpark-check .hero h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.03em; }
-  .fuhrpark-check .hero p { font-size: 20px; color: #CBD5E1; max-width: 620px; }
-  .fuhrpark-check .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
-  .fuhrpark-check .example { flex: 1 1 320px; background: #1E293B; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
-  .fuhrpark-check .example .small { font-size: 15px; color: #94A3B8; }
-  .fuhrpark-check .example .big { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
-  .fuhrpark-check .example ul { margin: 0; padding: 20px 0 0; list-style: none; border-top: 1px solid #334155; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #E2E8F0; }
-
-  .fuhrpark-check .feature .num { font-size: 32px; font-weight: 800; color: var(--red); }
-  .fuhrpark-check .feature h3 { font-size: 18px; margin: 8px 0 6px; }
-  .fuhrpark-check .feature p { color: var(--muted); }
-
-  /* Bericht-Vorschau */
-  .fuhrpark-check .preview-row { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
-  .fuhrpark-check .preview-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
-  .fuhrpark-check .preview-box { flex: 0 0 auto; width: 476px; height: 560px; overflow: hidden; border-radius: var(--radius);
-    border: 1px solid var(--line); background: #fff; box-shadow: 0 24px 48px rgba(15,23,42,.12); }
-  .fuhrpark-check .report { width: 794px; transform: scale(.6); transform-origin: top left; padding: 44px 56px; color: var(--ink); font-size: 13px; }
-  @media (max-width: 540px) {
-    .fuhrpark-check .preview-box { width: 100%; max-width: 334px; height: 400px; }
-    .fuhrpark-check .report { transform: scale(.42); }
-  }
-  .fuhrpark-check .r-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 20px; }
-  .fuhrpark-check .r-head .meta { font-size: 12px; color: var(--muted); text-align: right; }
-  .fuhrpark-check .r-title { font-size: 30px; font-weight: 800; margin: 6px 0 4px; }
-  .fuhrpark-check .r-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
-  .fuhrpark-check .r-kpis div { background: #F1F5F9; border-radius: 12px; padding: 18px; }
-  .fuhrpark-check .r-kpis small { display: block; font-size: 12px; color: var(--muted); }
-  .fuhrpark-check .r-kpis b { font-size: 26px; }
-  .fuhrpark-check .r-kpis .dark { background: var(--ink); color: #fff; } .fuhrpark-check .r-kpis .dark small { color: #CBD5E1; } .fuhrpark-check .r-kpis .dark b { color: #FCA5A5; }
-  .fuhrpark-check .r-table { border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden; }
-  .fuhrpark-check .r-row { display: grid; grid-template-columns: 24px 1fr 64px 84px; gap: 10px; padding: 8px 14px; border-top: 1px solid #E2E8F0; }
-  .fuhrpark-check .r-row:first-child { border-top: 0; background: #F8FAFC; font-weight: 700; color: var(--muted); padding: 10px 14px; }
-  .fuhrpark-check .r-row span { display: block; font-size: 12px; color: var(--muted); }
-  .fuhrpark-check .r-row .chf { text-align: right; font-weight: 700; }
-  .fuhrpark-check .r-total { border-top: 2px solid var(--ink); background: #F8FAFC; font-weight: 800; }
-
-  /* Ablauf */
-  .fuhrpark-check .steps { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
-  .fuhrpark-check .step-no { width: 48px; height: 48px; border-radius: 12px; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; }
-  .fuhrpark-check .step h3 { font-size: 20px; margin: 12px 0 8px; }
-  .fuhrpark-check .step p { color: var(--muted); }
-
-  /* Preise */
-  .fuhrpark-check .price { display: flex; flex-direction: column; gap: 10px; border-radius: 20px; padding: 32px; }
-  .fuhrpark-check .price h3 { font-size: 18px; }
-  .fuhrpark-check .price .for { font-size: 15px; color: var(--muted); }
-  .fuhrpark-check .price .amount { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
-  .fuhrpark-check .price .amount small { font-size: 18px; font-weight: 500; color: var(--muted); }
-  .fuhrpark-check .price ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 15px; }
-  .fuhrpark-check .price.dark { background: var(--ink); color: #fff; }
-  .fuhrpark-check .price.dark .for, .fuhrpark-check .price.dark .amount small { color: #CBD5E1; } .fuhrpark-check .price.dark ul { color: #E2E8F0; }
-  .fuhrpark-check .addon { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
-  .fuhrpark-check .note { font-size: 15px; color: var(--muted); margin-top: 16px; }
-
-  /* FAQ */
-  .fuhrpark-check details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; }
-  .fuhrpark-check details + details { margin-top: 12px; }
-  .fuhrpark-check summary { font-weight: 700; font-size: 17px; cursor: pointer; }
-  .fuhrpark-check details p { margin-top: 10px; color: var(--muted); }
-
-  /* Kontakt */
-  .fuhrpark-check .contact { background: var(--red); color: #fff; }
-  .fuhrpark-check .contact .wrap { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; padding-top: 80px; padding-bottom: 80px; }
-  .fuhrpark-check .contact-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
-  .fuhrpark-check .contact-text p { font-size: 18px; color: #FEE2E2; }
-  .fuhrpark-check .contact-text a { color: #fff; font-weight: 700; }
-  .fuhrpark-check .form-box { flex: 1 1 420px; background: #fff; color: var(--ink); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
-  .fuhrpark-check .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 160px; }
-  .fuhrpark-check .field-row { display: flex; flex-wrap: wrap; gap: 16px; }
-  .fuhrpark-check label { font-size: 15px; font-weight: 600; }
-  .fuhrpark-check input, .fuhrpark-check textarea { font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #CBD5E1; border-radius: 10px; width: 100%; }
-  .fuhrpark-check input:focus, .fuhrpark-check textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; }
-  .fuhrpark-check .hp { position: absolute; left: -9999px; }
-  .fuhrpark-check .form-small { font-size: 13px; color: var(--muted); }
-    .fuhrpark-check .btn-wa { background: var(--ink); color: #fff; text-align: center; } .fuhrpark-check .btn-wa:hover { color: #fff; background: #1E293B; }
-  .fuhrpark-check .form-box .btn-red { text-align: center; }
-  .fuhrpark-check .msg { font-size: 15px; font-weight: 600; padding: 12px 14px; border-radius: 10px; display: none; }
-  .fuhrpark-check .msg.ok { display: block; background: #DCFCE7; color: #14532D; }
-  .fuhrpark-check .msg.err { display: block; background: #FEE2E2; color: #7F1D1D; }
-
-  .fuhrpark-check footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-top: 32px; padding-bottom: 32px; font-size: 14px; color: var(--muted); }
-  .fuhrpark-check footer a { color: var(--muted); }
-
-</style>
+<link rel="stylesheet" href="/assets/css/fuhrpark-check.css">
 </head>
 <body>
 <header class="site">
@@ -967,11 +843,7 @@
       <picture><img class="logo-image" src="/assets/brand/fleetswiss-logo.png" alt="FleetSwiss" width="1200" height="175"></picture>
     </a>
     <nav class="primary" aria-label="Hauptnavigation">
-      <a href="/produkt.html">Produkt</a>
-      <a href="/funktionen.html">Funktionen</a>
 <a href="/fuhrpark-check.html">Fuhrpark-Check</a>
-      <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
-      <a href="/sicherheit.html">Sicherheit</a>
       <a href="/ueber-uns.html">Über uns</a>
       <a href="/#kontakt">Kontakt</a>
     </nav>
@@ -981,11 +853,7 @@
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="/produkt.html">Produkt</a>
-    <a href="/funktionen.html">Funktionen</a>
 <a href="/fuhrpark-check.html">Fuhrpark-Check</a>
-    <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
-    <a href="/sicherheit.html">Sicherheit</a>
     <a href="/ueber-uns.html">Über uns</a>
     <a href="/#kontakt">Kontakt</a>
     <a href="mailto:info@fleetswiss.ch" class="btn btn-primary">Angebot anfordern</a>
@@ -993,28 +861,33 @@
 </header>
 <main class="fuhrpark-check">
 <section class="hero">
-  <div class="wrap">
+  <div class="hero-media"><img src="/assets/fleetswiss-fahrzeuge-alpen.jpg" alt="Weisse FleetSwiss-Firmenfahrzeuge vor Alpenpanorama und FleetSwiss-Gebäude" width="1920" height="800" fetchpriority="high" decoding="async"></div>
+  <div class="wrap hero-inner">
     <div class="hero-text">
       <div class="eyebrow">Fuhrpark-Check für Schweizer KMU</div>
       <h1>Ihr Fuhrpark kostet mehr als nötig. Wir zeigen Ihnen, wo – in Franken.</h1>
+      <p class="independence"><span aria-hidden="true">✓</span><span>Unabhängiger Fuhrpark-Check: Wir verkaufen kein Leasing, keine Versicherungen und keine Fahrzeuge.</span></p>
       <p>Für Firmen mit 10 bis 100 Fahrzeugen. Sie schicken uns Ihre Unterlagen, wir liefern einen klaren Bericht mit konkreten Sparpotenzialen. Festpreis, in 5 Arbeitstagen.</p>
       <div class="btn-row">
-        <a class="btn btn-red" href="#kontakt">Fuhrpark-Check anfragen</a>
+        <a class="btn btn-primary" href="#kontakt">Fuhrpark-Check anfragen</a>
         <a class="btn btn-ghost" href="#ablauf">So funktioniert es</a>
       </div>
     </div>
+
+  </div>
+</section>
+<section class="example-section" aria-label="Beispiel aus dem Musterbericht"><div class="wrap">
     <aside class="example" aria-label="Beispiel aus dem Musterbericht">
       <div class="small">Beispiel aus unserem Musterbericht (fiktive Firma)</div>
       <div class="big">29'900 CHF</div>
-      <div style="color:#CBD5E1">Sparpotenzial pro Jahr bei einer Flotte mit 24 Fahrzeugen</div>
+      <div style="color:var(--slate)">Sparpotenzial pro Jahr bei einer Flotte mit 24 Fahrzeugen</div>
       <ul>
         <li>Ein kaum genutztes Poolfahrzeug: 9'600 CHF</li>
         <li>Leasing-Kilometer falsch eingestellt: 8'400 CHF</li>
         <li>Service und Reifen ohne Rahmenvertrag: 5'760 CHF</li>
       </ul>
     </aside>
-  </div>
-</section>
+</div></section>
 
 <section id="leistung" class="section">
   <div class="wrap">
@@ -1030,6 +903,8 @@
     </div>
   </div>
 </section>
+
+
 
 <section class="section" style="padding-top:0">
   <div class="wrap preview-row">
@@ -1058,14 +933,14 @@
           <div class="r-row"><b>4</b><div><b>Flottenpolice statt Einzelpolicen</b><span>24 Einzelversicherungen bei 3 Versicherern</span></div><div>mittel</div><div class="chf">2'700</div></div>
           <div class="r-row"><b>5</b><div><b>Schäden senken</b><span>Übergabeprotokoll und Schadenmeldung per App</span></div><div>mittel</div><div class="chf">2'000</div></div>
           <div class="r-row"><b>6</b><div><b>Tankkarte mit Flottenrabatt</b><span>Rund 36'000 Liter pro Jahr, 4 Rappen pro Liter</span></div><div>gering</div><div class="chf">1'440</div></div>
-          <div class="r-row r-total"><div></div><div>Total Sparpotenzial</div><div></div><div class="chf" style="color:#C8102E">29'900</div></div>
+          <div class="r-row r-total"><div></div><div>Total Sparpotenzial</div><div></div><div class="chf" style="color:var(--blue)">29'900</div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="ablauf" class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<section id="ablauf" class="section" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <h2 style="font-size:40px;margin-bottom:40px">So läuft der Check ab</h2>
     <div class="steps">
@@ -1119,10 +994,10 @@
     <div class="contact-text">
       <h2 style="font-size:40px">Wie viel kostet Ihr Fuhrpark zu viel?</h2>
       <p>Schreiben Sie uns kurz, wie viele Fahrzeuge Sie haben. Sie hören innert 24 Stunden von uns.</p>
-      <p style="color:#fff">Oder direkt per E-Mail: <a href="mailto:info@fleetswiss.ch">info@fleetswiss.ch</a></p>
+      <p style="color:var(--slate)">Oder direkt per E-Mail: <a href="mailto:info@fleetswiss.ch">info@fleetswiss.ch</a></p>
     </div>
     <div class="form-box">
-      <a class="btn btn-red" href="mailto:info@fleetswiss.ch?subject=Anfrage%20Fuhrpark-Check&amp;body=Firma%3A%20%0AAnzahl%20Fahrzeuge%3A%20%0ATelefon%3A%20%0A%0ANachricht%3A%20">Fuhrpark-Check per E-Mail anfragen</a>
+      <a class="btn btn-primary" href="mailto:info@fleetswiss.ch?subject=Anfrage%20Fuhrpark-Check&amp;body=Firma%3A%20%0AAnzahl%20Fahrzeuge%3A%20%0ATelefon%3A%20%0A%0ANachricht%3A%20">Fuhrpark-Check per E-Mail anfragen</a>
       <a class="btn btn-wa" href="https://wa.me/41766070531?text=Guten%20Tag%2C%20ich%20interessiere%20mich%20f%C3%BCr%20den%20Fuhrpark-Check." target="_blank" rel="noopener noreferrer">Per WhatsApp schreiben</a>
       <p class="form-small">Bitte nennen Sie Firma und Anzahl Fahrzeuge – dann können wir Ihnen direkt ein Angebot machen.</p>
     </div>
@@ -1166,7 +1041,7 @@
     <div class="footer-bottom">
       <span>© 2026 FleetSwiss. Alle Rechte vorbehalten.</span>
       <div class="swiss-badge">
-        <svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#C7492B"/><rect x="13" y="8" width="6" height="16" fill="#fff"/><rect x="8" y="13" width="16" height="6" fill="#fff"/></svg>
+
         Swiss based. Globally minded.
       </div>
     </div>

@@ -113,5 +113,11 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 `Dockerfile` und `deploy/nginx/default.conf.template` bleiben im Repository, werden im Modus «Statische Seite» aber **nicht verwendet**. Sie stammen aus einer früheren Variante mit Dockerfile-Build und nginx und enthalten deren Clean-URL- und Weiterleitungsregeln. Für einen späteren Wechsel auf Dockerfile/nginx müssten sie an das `.html`-URL-Schema aus Abschnitt 2 angepasst werden.
 
 ## Vor Go-live nicht vergessen
-- Website nach eigener Freigabe veröffentlichen; keine Abhängigkeit von einer App-Freigabe.
-- Rechtstext-Freigabe gemäss `docs/APP-TRENNUNG-RECHTSTEXT-PRUEFUNG.md` einholen. Bestehende Rechtstexte wurden inhaltlich nicht geändert.
+- NICHT veröffentlichen, bis der Inhaber die Abschaltung der App bei Hetzner und Supabase bestätigt hat: Der vorbereitete Datenschutztext beschreibt diese Abschaltung bereits als erfolgt. Danach separate Website-Freigabe abwarten.
+- Datenschutztexte nach Inhaberwortlaut vorbereitet; Diff unter `docs/DATENSCHUTZ-DIFF-2026-11-30.md`. AGB inhaltlich unverändert.
+
+## Nachtrag: Fuhrpark-Check, 30.11.2026
+- Header aller Sprachen: Fuhrpark-Check, Über uns, Kontakt; Softwareseiten bleiben im Footer erreichbar.
+- Gemeinsames Hero-Bild unter `/assets/fleetswiss-fahrzeuge-alpen.jpg`; unveränderte JPEG-Bytes der bisherigen Startseiten-Einbettung, jetzt in DE/FR/EN und Fuhrpark-Check referenziert.
+- Seiten-CSS: `/assets/css/fuhrpark-check.css`, Light/Dark über bestehendes `data-theme`.
+- Die App-Adresse steht ausschliesslich als nicht verlinkter Hinweis im ausdrücklich freigegebenen Datenschutztext. Keine App- oder Checkout-Links.
