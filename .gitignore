@@ -2,5 +2,3 @@
 /node_modules/
 /test-results/
 /.env*
-!/supabase/functions/.env.example
-/supabase/.temp/

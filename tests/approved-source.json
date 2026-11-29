@@ -1,6 +1,26 @@
 {
-  "lineEndings": "normalized LF for cross-platform Git checkouts",
-  "originalHtmlSha256": "7b21158a08da947d5bfd9699fd19750d9914af2abcb17746b956876e752984c6",
-  "integratedHtmlSha256": "cde8a5d106972de4fe69a68623f7f8ec10dadd5398ef8736f96293de146d22b8",
-  "originalSqlSha256": "24f85669fe549027914ba2397ed4c3b34841991cbcaee1cfc923b2bb734637db"
+  "lineEndings": "LF normalized",
+  "originalHtmlSha256": "2b0783440121710ac3ddbbf3bb3bb29df676e6129707026002189c11f0958dff",
+  "mainHtmlSha256": "afc849685bb10c4b84401801ebdfc2fd4ddb5bb2b9439ffaf80fc768c5aa3fcb",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "FleetSwiss",
+    "url": "https://fleetswiss.ch",
+    "email": "info@fleetswiss.ch",
+    "description": "Fuhrpark-Check und Fleet Management für Schweizer KMU",
+    "areaServed": "CH",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Baarermattstrasse 8b",
+      "postalCode": "6340",
+      "addressLocality": "Baar",
+      "addressCountry": "CH"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Alpine Service Switzerland GmbH"
+    }
+  },
+  "authorizedException": "30.11.2026: existing blue FleetSwiss logo replaces red text wordmark inside sample report; copy and prices unchanged"
 }

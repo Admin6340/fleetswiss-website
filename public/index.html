@@ -879,7 +879,7 @@
   }
 </style>
 <style id="login-button">
-  /* Login-Button (externer Wechsel zu app.fleetswiss.ch) */
+  /* Historische Button-Stile; kein App-Login auf der Website. */
   nav.primary a.nav-login { padding: 8px 18px; border: 1px solid var(--blue); border-radius: 6px; color: var(--blue); font-weight: 600; line-height: 1.2; transition: background .15s, color .15s; }
   nav.primary a.nav-login:hover, nav.primary a.nav-login:focus-visible { background: var(--blue); color: #fff; }
   .mobile-menu a.mobile-login { margin-top: 10px; border: 1px solid var(--blue); color: var(--blue); font-weight: 600; }
@@ -993,29 +993,27 @@
     <nav class="primary" aria-label="Hauptnavigation">
       <a href="/produkt.html">Produkt</a>
       <a href="/funktionen.html">Funktionen</a>
-      <a href="/fuhrpark-check">Fuhrpark-Check</a>
+<a href="/fuhrpark-check.html">Fuhrpark-Check</a>
       <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
       <a href="/sicherheit.html">Sicherheit</a>
       <a href="/ueber-uns.html">Über uns</a>
       <a href="/#kontakt">Kontakt</a>
-      <a href="https://app.fleetswiss.ch" class="nav-login">Login</a>
       <div class="lang-switch lang-desktop" role="group" aria-label="Sprache wählen"><a href="/" hreflang="de-CH" lang="de-CH" aria-current="page">DE</a><span aria-hidden="true">|</span><a href="/fr/" hreflang="fr-CH" lang="fr-CH">FR</a><span aria-hidden="true">|</span><a href="/en/" hreflang="en" lang="en">EN</a></div>
     </nav>
     <div class="nav-right">
-      <a href="/#kontakt" class="btn btn-primary" style="display:none" id="navCtaDesktop">Demo anfragen</a>
+      <a href="mailto:info@fleetswiss.ch" class="btn btn-primary" style="display:none" id="navCtaDesktop">Angebot anfordern</a>
       <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <a href="/produkt.html">Produkt</a>
     <a href="/funktionen.html">Funktionen</a>
-    <a href="/fuhrpark-check">Fuhrpark-Check</a>
+<a href="/fuhrpark-check.html">Fuhrpark-Check</a>
     <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
     <a href="/sicherheit.html">Sicherheit</a>
     <a href="/ueber-uns.html">Über uns</a>
     <a href="/#kontakt">Kontakt</a>
-    <a href="/#kontakt" class="btn btn-primary">Demo anfragen</a>
-    <a href="https://app.fleetswiss.ch" class="btn btn-outline mobile-login">Login</a>
+    <a href="mailto:info@fleetswiss.ch" class="btn btn-primary">Angebot anfordern</a>
     <div class="lang-switch lang-mobile" role="group" aria-label="Sprache wählen"><a href="/" hreflang="de-CH" lang="de-CH" aria-current="page">DE</a><span aria-hidden="true">|</span><a href="/fr/" hreflang="fr-CH" lang="fr-CH">FR</a><span aria-hidden="true">|</span><a href="/en/" hreflang="en" lang="en">EN</a></div>
   </div>
 </header>
@@ -1034,6 +1032,7 @@
         <li><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#2E9E5B"/><path d="M6 10.2l2.4 2.4L14 7" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Alles an einem Ort</li>
       </ul>
       <div class="hero-cta">
+<a class="btn btn-primary" href="/fuhrpark-check.html">Fuhrpark-Check</a>
         <a href="#kontakt" class="btn btn-primary">Demo anfragen</a>
         <a href="#produkt-teaser" class="btn btn-on-dark">Mehr erfahren</a>
       </div>
@@ -1229,10 +1228,10 @@
         <h2 id="lb-teaser-title">Nur das elektronische Fahrtenbuch benötigt?</h2>
         <p class="lb-teaser-lead">FleetSwiss Digital Logbook ist auch als eigenständige Lösung erhältlich.</p>
         <p>Poolfahrzeuge reservieren, QR-Code scannen und Fahrten digital dokumentieren.</p>
-        <p class="lb-teaser-price">Ab CHF 99.– <span>/ Monat · jährliche Abrechnung · exkl. MWST · Aufschaltung einmalig ab CHF 350.–</span></p>
+
         <div class="lb-teaser-cta">
           <a href="/elektronisches-fahrtenbuch.html" class="btn btn-primary">Digital Logbook entdecken</a>
-          <a href="/elektronisches-fahrtenbuch.html#preise" class="btn btn-outline">Jetzt online abschliessen</a>
+          <a href="mailto:info@fleetswiss.ch" class="btn btn-outline">Angebot anfordern</a>
         </div>
       </div>
       <figure class="lb-teaser-visual">
@@ -1246,42 +1245,7 @@
   </section>
 
   <!-- PRICING: Leistungsmodelle & Preise -->
-  <section id="preise" style="background:var(--paper);" aria-labelledby="preise-title">
-    <div class="wrap">
-      <div class="pricing-panel pricing-models">
-        <div class="pm-head">
-          <div class="eyebrow" style="color:#7EB4E6;">Leistungsmodelle</div>
-          <h2 id="preise-title">Software oder Fleet Management – passend zu Ihrer Flotte</h2>
-          <p>Verwalten Sie Ihren Fuhrpark eigenständig mit FleetSwiss, oder lassen Sie sich zusätzlich bei operativen Fuhrparkprozessen unterstützen.</p>
-        </div>
-        <div class="pm-grid">
-          <article class="pricing-side pm-card" aria-labelledby="pm-software">
-            <div class="pricing-model">SaaS-Plattform</div>
-            <h3 id="pm-software">FleetSwiss Full Fleet Software</h3>
-            <p>Komplette digitale Flottenverwaltung: Fahrzeuge, Fahrer, Verträge, Schäden, Dokumente und operative Prozesse an einem Ort.</p>
-            <ul class="pm-list">
-              <li>Fahrzeug-, Fahrer- und Vertragsverwaltung</li>
-              <li>Poolfahrzeuge, Reservationen und QR-Fahrtenbuch</li>
-              <li>Schadenmanagement und Dokumente</li>
-              <li>Datenimport, PDF-Protokolle und Excel-/ZIP-Export</li>
-            </ul>
-            <div class="pm-price">Ab CHF 199.– pro Monat</div>
-            <p style="margin:6px 0 16px; font-size:14px; line-height:1.5; opacity:.85;">Bis 10 Fahrzeuge, grössere Flotten gestaffelt · alle Kernfunktionen inklusive · Einrichtung einmalig ab CHF 990.–, Fixpreis nach Datencheck</p>
-            <a href="#kontakt" class="btn btn-primary">Angebot anfordern</a>
-          </article>
-          <article class="pricing-side pm-card" aria-labelledby="pm-managed">
-            <div class="pricing-model">Fleet Management</div>
-            <h3 id="pm-managed">Managed Fleet</h3>
-            <p>Ergänzende Fleet-Management-Dienstleistungen passend zu Ihrer Flotte – von der Unterstützung bei Beschaffung und Vertragsprozessen bis zu Schaden-, Rückgabe- und Partnerprozessen. Umfang und Verantwortlichkeiten werden individuell vereinbart.</p>
-            <div class="pm-price">Ab CHF 790.– pro Monat</div>
-            <p style="margin:6px 0 16px; font-size:14px; line-height:1.5; opacity:.85;">Inklusive Software · Umfang nach Vereinbarung · Übernahme Ihrer Flotte einmalig ab CHF 1'490.–, Fixpreis nach Datencheck</p>
-            <a href="#kontakt" class="btn btn-on-dark">Fleet Management anfragen</a>
-          </article>
-        </div>
-        <p class="pm-note">Preise gestaffelt nach Flottengrösse. Die einmaligen Kosten für Einrichtung und Übernahme richten sich nach Datenlage und Umfang und werden vor Vertragsabschluss als Fixpreis offeriert. Alle Preise exkl. MWST.</p>
-      </div>
-    </div>
-  </section>
+  <section id="preise" class="page-cta"><div class="wrap"><h2>Software auf Anfrage</h2><p>Die Software bieten wir derzeit auf Anfrage an.</p><p>Wir besprechen Ihren Bedarf und erstellen ein individuelles Angebot.</p><a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a></div></section>
 
   <!-- CONTACT -->
   <section class="contact-section" id="kontakt" aria-labelledby="kontakt-title">
