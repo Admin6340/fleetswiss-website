@@ -1,7 +1,7 @@
-# FleetSwiss – Deployment (Stand 26.09.2026, V1.10 FINAL)
+# FleetSwiss – Deployment (Stand 30.11.2026, Website unabhängig von der App)
 
 **Produktiver Hosting-Modus: Nine Deploio, App-Typ «Statische Seite».**
-Die Website ist rein statisch: 8 HTML-Seiten und lokale Assets. Es gibt keine Rewrites, keine serverseitigen Weiterleitungen und keine Clean URLs. Jede Adresse entspricht genau einer Datei.
+Die Website ist rein statisch: statische HTML-Seiten und lokale Assets. Es gibt keine Rewrites, keine serverseitigen Weiterleitungen und keine Clean URLs. Jede Adresse entspricht genau einer Datei.
 
 ## 1. Paketinhalt
 - **`public/`** ist das Web-Root. Nur dieser Ordner wird als statische Seite ausgeliefert.
@@ -10,6 +10,7 @@ Die Website ist rein statisch: 8 HTML-Seiten und lokale Assets. Es gibt keine Re
 
 ```
 public/
+  fuhrpark-check.html
   index.html  produkt.html  funktionen.html  elektronisches-fahrtenbuch.html
   fr/  (6 Seiten, französisch)   en/  (6 Seiten, englisch)
   sicherheit.html  ueber-uns.html  impressum.html  datenschutz.html  agb.html
@@ -34,6 +35,7 @@ public/
 | Seite | Öffentliche URL = Canonical = Sitemap |
 |---|---|
 | Startseite | `https://fleetswiss.ch/` (liefert `index.html`) |
+| Fuhrpark-Check (nur DE) | `https://fleetswiss.ch/fuhrpark-check.html` |
 | Produkt | `https://fleetswiss.ch/produkt.html` |
 | Funktionen | `https://fleetswiss.ch/funktionen.html` |
 | Elektronisches Fahrtenbuch (Digital Logbook) | `https://fleetswiss.ch/elektronisches-fahrtenbuch.html` |
@@ -73,13 +75,13 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 - Keine Contact-API, kein Resend-Versand, keine WhatsApp-/Meta-Skripte oder -Widgets auf der Website. Beim normalen Seitenaufruf entsteht keine Anfrage an WhatsApp oder Meta.
 - Die separat vorbereitete `fleetswiss-contact-api` (eigenes Repository) und die Resend-Domain `send.fleetswiss.ch` sind **nicht** Bestandteil dieses Website-Deployments.
 
-## 5a. Digital Logbook – Onlineabschluss und Vertriebsregel
-- Nur das Digital Logbook ist online abschliessbar. Full Fleet Software und Fleet Management Service ausschliesslich «Angebot anfordern» (Kontakt).
-- Die Buttons «Jetzt online abschliessen» tragen `data-checkout-plan` (starter, business, business-plus, professional; Hero ohne Paket).
-- Checkout-Endpunkt: in `elektronisches-fahrtenbuch.html` die Variable `CHECKOUT_URL` setzen. Die Buttons zeigen dann auf `CHECKOUT_URL?plan=…`, der Hinweis zur Bestellung per E-Mail wird ausgeblendet.
-- **Gesetzt (V1.11 FINAL):** `CHECKOUT_URL = https://app.fleetswiss.ch/checkout` (von Codex bestätigt). Die fünf Button-Ziele und das Ausblenden des Hinweises stehen zusätzlich direkt im HTML, damit sie auch ohne JavaScript und für Suchmaschinen korrekt sind. Bei einer Änderung der URL beide Stellen anpassen.
-- Solange `CHECKOUT_URL` leer ist, führen die Buttons zu den Vertragsbedingungen mit Hinweis zur Bestellung per E-Mail – es wird keine Bestellung vorgetäuscht.
-- Eine Adresse `/digital-logbook` gibt es nicht (Nine «Statische Seite»: keine Clean URLs, keine Weiterleitungen).
+## 5a. Software ausschliesslich auf Anfrage
+- Die Website ist unabhängig von der App veröffentlichbar. Kein Login und kein Checkout auf der Website.
+- Softwareseiten bleiben in DE/FR/EN online, ohne Softwarepreise, Pakete und Online-Abschluss. Angebote ausschliesslich über `mailto:info@fleetswiss.ch`.
+- `CHECKOUT_URL` ist entfernt; es gibt keine Weiterleitung zur App.
+- Fuhrpark-Check ist nur deutsch verfügbar. Inhalt und freigegebene Preise bleiben unverändert; die Startseiten verlinken ihn prominent, FR/EN mit Sprachhinweis DE.
+- Kein Kontaktformular, kein Supabase, keine Edge Function, keine API und keine Secrets erforderlich.
+- `_import-claude/` bleibt ignoriert; die Originaldatei ist nur für eine erneute lokale Übernahme nötig. Die fertige Seite wird direkt ausgeliefert.
 
 ## 5b. Mehrsprachigkeit DE / FR / EN (V1.13)
 - Deutsch ist Standardsprache (`/`, bestehende URLs unverändert). Französisch unter `/fr/`, Englisch unter `/en/`. Keine automatische Weiterleitung nach Browsersprache.
@@ -98,7 +100,7 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 - Sprachumschalter DE | FR | EN im Desktop-Header und im Mobile-Menü; er führt auf die entsprechende Seite der Zielsprache. Bis einschliesslich 1180 px Breite erscheint in allen Sprachen das Menü-Symbol mit dem Umschalter im Mobile-Menü.
 - Rechtstexte (Datenschutz, Impressum, AGB) existieren nur in der freigegebenen deutschen Fassung. FR/EN verlinken sie mit `hreflang="de"` und dem Hinweis, dass die freigegebene Fassung auf Deutsch vorliegt. Auf den Rechtstext-Seiten ist nur DE aktiv; FR/EN sind deaktiviert (kein Link), und ein Hinweis unter dem Header erklärt in allen drei Sprachen, dass die freigegebene Rechtsfassung ausschliesslich auf Deutsch vorliegt.
 - Die Fahrer-Screens zeigen die deutsche Oberfläche; FR/EN kennzeichnen sie in der Bildunterschrift als Beispielansicht mit deutscher Oberfläche.
-- Checkout-Ziele, Preise, Fahrzeuglimits, Vertragsbedingungen und Vertriebsregeln sind in allen Sprachen identisch; der Checkout erhält keinen Sprachparameter.
+- Software-Anfragehinweise und Mailto-Aktionen sind in DE/FR/EN gepflegt. Fuhrpark-Check und Rechtstexte sind nur deutsch.
 - Übersetzungswörterbuch und Generator liegen unter `tools/i18n/` (nicht Teil des Web-Roots, werden nicht ausgeliefert). Änderungen am deutschen Text sind im Wörterbuch für FR/EN nachzuziehen.
 
 ## 6. Prüfung vor und nach jedem Deployment
@@ -111,5 +113,11 @@ Permissions-Policy: camera=(), microphone=(), geolocation=()
 `Dockerfile` und `deploy/nginx/default.conf.template` bleiben im Repository, werden im Modus «Statische Seite» aber **nicht verwendet**. Sie stammen aus einer früheren Variante mit Dockerfile-Build und nginx und enthalten deren Clean-URL- und Weiterleitungsregeln. Für einen späteren Wechsel auf Dockerfile/nginx müssten sie an das `.html`-URL-Schema aus Abschnitt 2 angepasst werden.
 
 ## Vor Go-live nicht vergessen
-- Website erst nach Freigabe der produktiven FleetSwiss-App deployen (verifizierte Datenbankmigration 049, Production-Smoke-Test), da die Checkout-Buttons auf `https://app.fleetswiss.ch/checkout` führen.
-- Datenschutzerklärung Ziff. 27/28 (Datenstandort Schweiz) mit dem tatsächlich gewählten Hosting der Plattform abgleichen; Ziff. 34 (Server-Logdaten) mit Nine als Website-Hoster abgleichen
+- NICHT veröffentlichen, bis der Inhaber die Abschaltung der App bei Hetzner und Supabase bestätigt hat: Der vorbereitete Datenschutztext beschreibt diese Abschaltung bereits als erfolgt. Danach separate Website-Freigabe abwarten.
+- Datenschutztexte nach Inhaberwortlaut vorbereitet; Diff unter `docs/DATENSCHUTZ-DIFF-2026-11-30.md`. AGB inhaltlich unverändert.
+
+## Nachtrag: Fuhrpark-Check, 30.11.2026
+- Header aller Sprachen: Fuhrpark-Check, Über uns, Kontakt; Softwareseiten bleiben im Footer erreichbar.
+- Gemeinsames Hero-Bild unter `/assets/fleetswiss-fahrzeuge-alpen.jpg`; unveränderte JPEG-Bytes der bisherigen Startseiten-Einbettung, jetzt in DE/FR/EN und Fuhrpark-Check referenziert.
+- Seiten-CSS: `/assets/css/fuhrpark-check.css`, Light/Dark über bestehendes `data-theme`.
+- Die App-Adresse steht ausschliesslich als nicht verlinkter Hinweis im ausdrücklich freigegebenen Datenschutztext. Keine App- oder Checkout-Links.

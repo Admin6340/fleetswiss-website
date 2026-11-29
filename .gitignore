@@ -1,0 +1,4 @@
+/_import-claude/
+/node_modules/
+/test-results/
+/.env*

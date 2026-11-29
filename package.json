@@ -1,0 +1,15 @@
+{
+  "name": "fleetswiss-website-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "check": "node --check tools/contact-only.mjs && node --check tools/prepare-fuhrpark-check.mjs && node --check tools/fuhrpark-check-layout.mjs && node --test tests/*.test.mjs",
+    "test:theme": "node tests/theme-browser.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "postcss": "8.5.6"
+  }
+}

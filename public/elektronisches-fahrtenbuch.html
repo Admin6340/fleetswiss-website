@@ -739,7 +739,7 @@
   }
 </style>
 <style id="login-button">
-  /* Login-Button (externer Wechsel zu app.fleetswiss.ch) */
+  /* Historische Button-Stile; kein App-Login auf der Website. */
   nav.primary a.nav-login { padding: 8px 18px; border: 1px solid var(--blue); border-radius: 6px; color: var(--blue); font-weight: 600; line-height: 1.2; transition: background .15s, color .15s; }
   nav.primary a.nav-login:hover, nav.primary a.nav-login:focus-visible { background: var(--blue); color: #fff; }
   .mobile-menu a.mobile-login { margin-top: 10px; border: 1px solid var(--blue); color: var(--blue); font-weight: 600; }
@@ -921,29 +921,21 @@
       <picture><img class="logo-image" src="/assets/brand/fleetswiss-logo.png" alt="FleetSwiss" width="1200" height="175"></picture>
     </a>
     <nav class="primary" aria-label="Hauptnavigation">
-      <a href="/produkt.html">Produkt</a>
-      <a href="/funktionen.html">Funktionen</a>
-      <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
-      <a href="/sicherheit.html">Sicherheit</a>
+<a href="/fuhrpark-check.html">Fuhrpark-Check</a>
       <a href="/ueber-uns.html">Über uns</a>
       <a href="/#kontakt">Kontakt</a>
-      <a href="https://app.fleetswiss.ch" class="nav-login">Login</a>
       <div class="lang-switch lang-desktop" role="group" aria-label="Sprache wählen"><a href="/elektronisches-fahrtenbuch.html" hreflang="de-CH" lang="de-CH" aria-current="page">DE</a><span aria-hidden="true">|</span><a href="/fr/carnet-de-route-electronique.html" hreflang="fr-CH" lang="fr-CH">FR</a><span aria-hidden="true">|</span><a href="/en/electronic-logbook.html" hreflang="en" lang="en">EN</a></div>
     </nav>
     <div class="nav-right">
-      <a href="/#kontakt" class="btn btn-primary" style="display:none" id="navCtaDesktop">Demo anfragen</a>
+      <a href="mailto:info@fleetswiss.ch" class="btn btn-primary" style="display:none" id="navCtaDesktop">Angebot anfordern</a>
       <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="/produkt.html">Produkt</a>
-    <a href="/funktionen.html">Funktionen</a>
-    <a href="/elektronisches-fahrtenbuch.html">E-Fahrtenbuch</a>
-    <a href="/sicherheit.html">Sicherheit</a>
+<a href="/fuhrpark-check.html">Fuhrpark-Check</a>
     <a href="/ueber-uns.html">Über uns</a>
     <a href="/#kontakt">Kontakt</a>
-    <a href="/#kontakt" class="btn btn-primary">Demo anfragen</a>
-    <a href="https://app.fleetswiss.ch" class="btn btn-outline mobile-login">Login</a>
+    <a href="mailto:info@fleetswiss.ch" class="btn btn-primary">Angebot anfordern</a>
     <div class="lang-switch lang-mobile" role="group" aria-label="Sprache wählen"><a href="/elektronisches-fahrtenbuch.html" hreflang="de-CH" lang="de-CH" aria-current="page">DE</a><span aria-hidden="true">|</span><a href="/fr/carnet-de-route-electronique.html" hreflang="fr-CH" lang="fr-CH">FR</a><span aria-hidden="true">|</span><a href="/en/electronic-logbook.html" hreflang="en" lang="en">EN</a></div>
   </div>
 </header>
@@ -955,15 +947,16 @@
       <div>
         <div class="eyebrow">FleetSwiss Digital Logbook</div>
         <h1 id="lb-title">Elektronisches Fahrtenbuch für Unternehmen</h1>
+<p class="software-availability" style="margin-top:16px;font-size:18px;font-weight:600;">Die Software bieten wir derzeit auf Anfrage an.</p>
         <p class="lb-brand">FleetSwiss Digital Logbook – Elektronisches Fahrtenbuch &amp; Poolfahrzeug-Reservation</p>
         <p class="lb-claim">Das Fahrtenbuch, das niemand mehr suchen muss.</p>
         <p class="lb-steps-line">Poolfahrzeug reservieren. QR-Code scannen. Fahrt starten. Fertig.</p>
         <p class="lb-text">FleetSwiss Digital Logbook ersetzt Papierfahrtenbücher durch einen einfachen digitalen Prozess. Mitarbeitende reservieren Poolfahrzeuge online und dokumentieren ihre Fahrten direkt über Smartphone oder Computer.</p>
         <div class="lb-cta">
-          <a href="https://app.fleetswiss.ch/checkout" class="btn btn-primary" data-checkout-plan="">Jetzt online abschliessen</a>
-          <a href="#funktionen" class="btn btn-on-dark">Funktionen ansehen</a>
+          <a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a>
+          <a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a>
         </div>
-        <p class="lb-from"><strong>Ab CHF 99.– / Monat</strong> · jährliche Abrechnung · exkl. MWST</p>
+
       </div>
       <figure class="lb-visual lb-phones">
         <div class="lb-phone-pair">
@@ -1077,7 +1070,7 @@
       <div class="section-head">
         <div class="eyebrow">Vertrauen und Datenschutz</div>
         <h2 id="lb-firma">Elektronisches Fahrtenbuch für Firmenfahrzeuge</h2>
-        <p>FleetSwiss ist ein Angebot für Unternehmen in der Schweiz – mit Preisen in CHF und einem Fokus auf Datenschutz und Nachvollziehbarkeit.</p>
+        <p>Die Software bieten wir derzeit auf Anfrage an.</p>
       </div>
       <div class="lb-trust">
         <div class="feature-card"><h3>Schweizer Anbieter</h3><p>FleetSwiss ist ein Produkt der Alpine Service Switzerland GmbH.</p></div>
@@ -1091,77 +1084,7 @@
   </section>
 
   <!-- PREISE -->
-  <section id="preise" class="lb-pricing" aria-labelledby="lb-preise">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Einfach starten. Später erweitern.</div>
-        <h2 id="lb-preise">Preise für das elektronische Fahrtenbuch</h2>
-        <p>FleetSwiss Digital Logbook ist auch ohne die vollständige Fleet-Management-Plattform erhältlich.</p>
-      </div>
-      <div class="lb-plans">
-          <article class="lb-plan" aria-labelledby="plan-starter">
-            <h3 id="plan-starter">Starter</h3>
-            <p class="lb-cap">Bis zu 5 Fahrtenbuch-Fahrzeuge</p>
-            <p class="lb-price">CHF 99.– <span>/ Monat</span></p>
-            <p class="lb-year">CHF 1'188.– jährlich</p>
-            <p class="lb-bill">Jährliche Abrechnung</p>
-            <ul><li>Elektronisches Fahrtenbuch</li><li>QR-Code</li><li>Poolreservation</li><li>Fahrer-/Benutzerverwaltung</li><li>Fahrtenhistorie</li><li>Reservierbare Ressourcen</li></ul>
-            <a href="https://app.fleetswiss.ch/checkout?plan=starter" class="btn btn-primary" data-checkout-plan="starter">Jetzt online abschliessen</a>
-          </article>
-          <article class="lb-plan featured" aria-labelledby="plan-business">
-            <span class="lb-badge">Beliebt</span><h3 id="plan-business">Business</h3>
-            <p class="lb-cap">Bis zu 10 Fahrtenbuch-Fahrzeuge</p>
-            <p class="lb-price">CHF 149.– <span>/ Monat</span></p>
-            <p class="lb-year">CHF 1'788.– jährlich</p>
-            <p class="lb-bill">Jährliche Abrechnung</p>
-            <ul><li>Alle Starter-Funktionen</li><li>Bis zu 10 Fahrtenbuch-Fahrzeuge</li><li>Poolfahrzeug-Reservation</li><li>Fahrer-/Benutzerverwaltung</li><li>Führerausweiskontrolle</li><li>Audit-Historie</li><li>Organisationsübergreifende Ressourcenfreigabe, sofern entsprechend konfiguriert</li></ul>
-            <a href="https://app.fleetswiss.ch/checkout?plan=business" class="btn btn-primary" data-checkout-plan="business">Jetzt online abschliessen</a>
-          </article>
-          <article class="lb-plan" aria-labelledby="plan-business-plus">
-            <h3 id="plan-business-plus">Business Plus</h3>
-            <p class="lb-cap">Bis zu 25 Fahrtenbuch-Fahrzeuge</p>
-            <p class="lb-price">CHF 249.– <span>/ Monat</span></p>
-            <p class="lb-year">CHF 2'988.– jährlich</p>
-            <p class="lb-bill">Jährliche Abrechnung</p>
-            <ul><li>Alle Business-Funktionen</li><li>Bis zu 25 Fahrtenbuch-Fahrzeuge</li></ul>
-            <a href="https://app.fleetswiss.ch/checkout?plan=business-plus" class="btn btn-primary" data-checkout-plan="business-plus">Jetzt online abschliessen</a>
-          </article>
-          <article class="lb-plan" aria-labelledby="plan-professional">
-            <h3 id="plan-professional">Professional</h3>
-            <p class="lb-cap">Bis zu 50 Fahrtenbuch-Fahrzeuge</p>
-            <p class="lb-price">CHF 399.– <span>/ Monat</span></p>
-            <p class="lb-year">CHF 4'788.– jährlich</p>
-            <p class="lb-bill">Jährliche Abrechnung</p>
-            <ul><li>Alle Business-Funktionen</li><li>Bis zu 50 Fahrtenbuch-Fahrzeuge</li></ul>
-            <a href="https://app.fleetswiss.ch/checkout?plan=professional" class="btn btn-primary" data-checkout-plan="professional">Jetzt online abschliessen</a>
-          </article>
-          <article class="lb-plan lb-enterprise" aria-labelledby="plan-enterprise">
-            <div><h3 id="plan-enterprise">Enterprise</h3><p class="lb-cap">Mehr als 50 Fahrzeuge</p></div>
-            <p class="lb-price">Individuelles Angebot</p>
-            <a href="/#kontakt" class="btn btn-outline">Angebot anfordern</a>
-          </article>
-      </div>
-      <p class="lb-price-note">Die Monatspreise dienen als Vergleichspreis. Die Abrechnung erfolgt jährlich im Voraus. Alle Preise exkl. gesetzlicher MWST.</p>
-      <div class="lb-boxes">
-        <div class="lb-box">
-          <h3>Einmalige Einrichtung</h3>
-          <p>Zusätzlich zum Abonnement fällt eine einmalige Einrichtungsgebühr an. Sie beträgt je nach Fahrzeuganzahl und Einrichtungsaufwand zwischen CHF 350.– und CHF 800.– (exkl. MWST). Die Höhe richtet sich nach dem erforderlichen Einrichtungs- und Onboardingaufwand und wird nach Eingang der Bestellung durch FleetSwiss mitgeteilt.</p>
-          <p>Die konkrete Einrichtungsgebühr wird Ihnen vor Durchführung des kostenpflichtigen Setups transparent mitgeteilt.</p>
-        </div>
-        <div class="lb-box" id="onlineabschluss">
-          <h3>Vertragsbedingungen Digital Logbook</h3>
-          <dl>
-            <dt>Mindestvertragslaufzeit</dt><dd>12 Monate</dd>
-            <dt>Verlängerung</dt><dd>jeweils 12 Monate</dd>
-            <dt>Kündigungsfrist</dt><dd>3 Monate zum Ende der jeweiligen Vertragsperiode</dd>
-            <dt>Abrechnung</dt><dd>jährlich im Voraus</dd>
-          </dl>
-          <p>Es gelten die <a href="/agb.html">AGB</a> und die <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
-          <p class="lb-checkout-note" data-checkout-note hidden>Der Onlineabschluss wird derzeit eingerichtet. Bis zur Freischaltung nehmen wir Ihre Bestellung gerne per E-Mail an <a href="mailto:info@fleetswiss.ch?subject=Bestellung%20FleetSwiss%20Digital%20Logbook">info@fleetswiss.ch</a> entgegen.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section id="preise" class="page-cta"><div class="wrap"><h2>Software auf Anfrage</h2><p>Die Software bieten wir derzeit auf Anfrage an.</p><p>Wir besprechen Ihren Bedarf und erstellen ein individuelles Angebot.</p><a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a></div></section>
 
   <!-- MEHR ALS EIN FAHRTENBUCH -->
   <section aria-labelledby="lb-mehr">
@@ -1177,14 +1100,14 @@
           <ul class="lb-tags"><li>Fahrzeuge</li><li>Fahrer</li><li>Verträge</li><li>Leasing</li><li>Dokumente</li><li>Schäden</li><li>Beschaffung</li><li>Poolfahrzeuge</li><li>Fahrtenbuch</li><li>Kosten</li><li>Historien</li><li>Reporting</li></ul>
           <p>Mehr zur <a href="/produkt.html" style="color:var(--blue);">Fleet Management Software</a> und zu den <a href="/funktionen.html" style="color:var(--blue);">Funktionen</a>.</p>
           <div class="lb-spacer"></div>
-          <a href="/#kontakt" class="btn btn-outline">Angebot anfordern</a>
+          <a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a>
         </div>
         <div class="feature-card">
           <h3>FleetSwiss Fleet Management</h3>
           <p class="lb-sub">Sie möchten das Fleet Management nicht nur digitalisieren, sondern auslagern?</p>
           <p>FleetSwiss unterstützt Unternehmen auf Wunsch auch bei der operativen Verwaltung ihrer Flotte.</p>
           <div class="lb-spacer"></div>
-          <a href="/#kontakt" class="btn btn-outline">Individuelles Angebot anfordern</a>
+          <a class="btn btn-primary" href="mailto:info@fleetswiss.ch">Angebot anfordern</a>
         </div>
       </div>
       <ol class="lb-ladder" aria-label="FleetSwiss Produktstufen">
@@ -1242,7 +1165,7 @@
         </details>
         <details>
           <summary>Was kostet das elektronische Fahrtenbuch?</summary>
-          <p>Das FleetSwiss Digital Logbook ist ab CHF 99.– pro Monat erhältlich (Starter, bis zu 5 Fahrtenbuch-Fahrzeuge, CHF 1'188.– jährlich). Die Abrechnung erfolgt jährlich im Voraus, alle Preise verstehen sich exklusive MWST. Zusätzlich fällt eine einmalige Einrichtungsgebühr an. Deren Höhe teilt FleetSwiss nach Eingang der Bestellung und vor Durchführung des kostenpflichtigen Setups mit.</p>
+          <p>Die Software bieten wir derzeit auf Anfrage an. Wir besprechen Ihren Bedarf und erstellen ein individuelles Angebot.</p>
         </details>
         <details>
           <summary>Kann FleetSwiss später zum vollständigen Fleet Management erweitert werden?</summary>
@@ -1315,20 +1238,6 @@
   })();
 </script>
 <script src="/assets/js/consent.js" defer></script>
-<script>
-  /* Onlineabschluss Digital Logbook: produktiven Checkout-Endpunkt hier eintragen (z. B. https://…).
-     Solange leer, führen die Buttons zu den Vertragsbedingungen mit dem Hinweis zur Bestellung per E-Mail.
-     Nur das Digital Logbook ist online abschliessbar; Full Fleet Software und Fleet Management nur auf Anfrage. */
-  (function () {
-    var CHECKOUT_URL = 'https://app.fleetswiss.ch/checkout';
-    if (!CHECKOUT_URL) return;
-    Array.prototype.forEach.call(document.querySelectorAll('a[data-checkout-plan]'), function (a) {
-      var plan = a.getAttribute('data-checkout-plan');
-      a.href = CHECKOUT_URL + (plan ? (CHECKOUT_URL.indexOf('?') < 0 ? '?' : '&') + 'plan=' + encodeURIComponent(plan) : '');
-    });
-    var note = document.querySelector('[data-checkout-note]');
-    if (note) note.hidden = true;
-  })();
-</script>
+
 </body>
 </html>

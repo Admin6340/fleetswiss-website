@@ -6,7 +6,7 @@ Geprüft per Browser-Audit auf allen 8 Seiten.
 - **Jetzt:** keine externen Domains beim Seitenaufruf. Geladen werden nur eigene Ressourcen der Domain (HTML, lokale Schrift, `consent.js`, Bilder unter `/assets/`)
 - Keine Analytics-, Marketing-, Tracking- oder Social-Pixel, keine iFrames, keine Karten oder Videos
 - Nicht-geladene Referenzen: OG-Tags (nur für Link-Vorschauen), JSON-LD-Kontext (`schema.org`, wird nicht aufgerufen)
-- Externe Links, die erst nach bewusstem Klick geöffnet werden: `https://wa.me/41766070531` (WhatsApp, neues Fenster, ohne Referrer) und `https://app.fleetswiss.ch` (Login)
+- Externe Links, die erst nach bewusstem Klick geöffnet werden: `https://wa.me/41766070531` (WhatsApp, neues Fenster, ohne Referrer)
 - Kein Kontaktformular, keine Contact-API, kein Resend-Versand für Website-Anfragen; Kontakt per `mailto:` und WhatsApp-Link
 
 ## Cookies und Browser-Speicher
