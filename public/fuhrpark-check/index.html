@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuhrpark-Check für Schweizer KMU | FleetSwiss</title>
+<meta name="description" content="Fuhrpark-Check für KMU mit 10 bis 100 Fahrzeugen: konkrete Sparpotenziale in Franken, Bericht in 5 Arbeitstagen, Festpreis ab CHF 890.–.">
+<link rel="canonical" href="https://fleetswiss.ch/fuhrpark-check">
+<meta property="og:title" content="Fuhrpark-Check für Schweizer KMU | FleetSwiss">
+<meta property="og:description" content="Wir zeigen Ihnen, wo Ihr Fuhrpark Geld verliert – in Franken. Festpreis, Bericht in 5 Arbeitstagen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fleetswiss.ch/fuhrpark-check">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "FleetSwiss",
+  "url": "https://fleetswiss.ch",
+  "email": "info@fleetswiss.ch",
+  "description": "Fuhrpark-Check und Fleet Management für Schweizer KMU",
+  "areaServed": "CH",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Baarermattstrasse 8b",
+    "postalCode": "6340",
+    "addressLocality": "Baar",
+    "addressCountry": "CH"
+  },
+  "parentOrganization": { "@type": "Organization", "name": "Alpine Service Switzerland GmbH" }
+}
+</script>
+<style>
+  /* Systemschrift statt Google Fonts: lädt schneller und es werden keine Daten an Google übertragen (Datenschutz). */
+  :root {
+    --ink: #0F172A; --ink-2: #334155; --muted: #475569; --line: #E5E7EB;
+    --bg: #F7F8FA; --white: #FFFFFF; --red: #C8102E; --red-dark: #9E0C24;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  a { color: var(--red); } a:hover { color: var(--red-dark); }
+  h1, h2, h3 { margin: 0; letter-spacing: -0.02em; line-height: 1.15; }
+  p { margin: 0; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .section { padding: 88px 0; }
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--red); }
+  .lead { font-size: 18px; line-height: 1.6; color: var(--muted); }
+  .btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 17px;
+    padding: 16px 28px; border-radius: 12px; border: 0; cursor: pointer; font-family: inherit; }
+  .btn-red { background: var(--red); color: #fff; } .btn-red:hover { background: var(--red-dark); color: #fff; }
+  .btn-ghost { border: 1px solid #475569; color: #fff; } .btn-ghost:hover { color: #fff; border-color: #fff; }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+
+  /* Kopfzeile */
+  header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  .nav { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; padding: 16px 24px; }
+  .logo { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); }
+  .logo span { color: var(--red); }
+  .nav nav { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px; font-weight: 500; }
+  .nav nav a { color: var(--ink-2); text-decoration: none; }
+  .nav nav a.btn { color: #fff; padding: 12px 20px; font-size: 15px; }
+
+  /* Hero */
+  .hero { background: var(--ink); color: #fff; }
+  .hero .wrap { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding-top: 96px; padding-bottom: 96px; }
+  .hero-text { flex: 999 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .hero .eyebrow { color: #F87171; }
+  .hero h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 800; letter-spacing: -0.03em; }
+  .hero p { font-size: 20px; color: #CBD5E1; max-width: 620px; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .example { flex: 1 1 320px; background: #1E293B; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .example .small { font-size: 15px; color: #94A3B8; }
+  .example .big { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
+  .example ul { margin: 0; padding: 20px 0 0; list-style: none; border-top: 1px solid #334155; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #E2E8F0; }
+
+  .feature .num { font-size: 32px; font-weight: 800; color: var(--red); }
+  .feature h3 { font-size: 18px; margin: 8px 0 6px; }
+  .feature p { color: var(--muted); }
+
+  /* Bericht-Vorschau */
+  .preview-row { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+  .preview-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+  .preview-box { flex: 0 0 auto; width: 476px; height: 560px; overflow: hidden; border-radius: var(--radius);
+    border: 1px solid var(--line); background: #fff; box-shadow: 0 24px 48px rgba(15,23,42,.12); }
+  .report { width: 794px; transform: scale(.6); transform-origin: top left; padding: 44px 56px; color: var(--ink); font-size: 13px; }
+  @media (max-width: 540px) {
+    .preview-box { width: 100%; max-width: 334px; height: 400px; }
+    .report { transform: scale(.42); }
+  }
+  .r-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 20px; }
+  .r-head .meta { font-size: 12px; color: var(--muted); text-align: right; }
+  .r-title { font-size: 30px; font-weight: 800; margin: 6px 0 4px; }
+  .r-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0; }
+  .r-kpis div { background: #F1F5F9; border-radius: 12px; padding: 18px; }
+  .r-kpis small { display: block; font-size: 12px; color: var(--muted); }
+  .r-kpis b { font-size: 26px; }
+  .r-kpis .dark { background: var(--ink); color: #fff; } .r-kpis .dark small { color: #CBD5E1; } .r-kpis .dark b { color: #FCA5A5; }
+  .r-table { border: 1px solid #E2E8F0; border-radius: 12px; overflow: hidden; }
+  .r-row { display: grid; grid-template-columns: 24px 1fr 64px 84px; gap: 10px; padding: 8px 14px; border-top: 1px solid #E2E8F0; }
+  .r-row:first-child { border-top: 0; background: #F8FAFC; font-weight: 700; color: var(--muted); padding: 10px 14px; }
+  .r-row span { display: block; font-size: 12px; color: var(--muted); }
+  .r-row .chf { text-align: right; font-weight: 700; }
+  .r-total { border-top: 2px solid var(--ink); background: #F8FAFC; font-weight: 800; }
+
+  /* Ablauf */
+  .steps { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .step-no { width: 48px; height: 48px; border-radius: 12px; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 20px; }
+  .step h3 { font-size: 20px; margin: 12px 0 8px; }
+  .step p { color: var(--muted); }
+
+  /* Preise */
+  .price { display: flex; flex-direction: column; gap: 10px; border-radius: 20px; padding: 32px; }
+  .price h3 { font-size: 18px; }
+  .price .for { font-size: 15px; color: var(--muted); }
+  .price .amount { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; }
+  .price .amount small { font-size: 18px; font-weight: 500; color: var(--muted); }
+  .price ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 15px; }
+  .price.dark { background: var(--ink); color: #fff; }
+  .price.dark .for, .price.dark .amount small { color: #CBD5E1; } .price.dark ul { color: #E2E8F0; }
+  .addon { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+  .note { font-size: 15px; color: var(--muted); margin-top: 16px; }
+
+  /* FAQ */
+  details { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; }
+  details + details { margin-top: 12px; }
+  summary { font-weight: 700; font-size: 17px; cursor: pointer; }
+  details p { margin-top: 10px; color: var(--muted); }
+
+  /* Kontakt */
+  .contact { background: var(--red); color: #fff; }
+  .contact .wrap { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; padding-top: 80px; padding-bottom: 80px; }
+  .contact-text { flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+  .contact-text p { font-size: 18px; color: #FEE2E2; }
+  .contact-text a { color: #fff; font-weight: 700; }
+  form { flex: 1 1 420px; background: #fff; color: var(--ink); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 160px; }
+  .field-row { display: flex; flex-wrap: wrap; gap: 16px; }
+  label { font-size: 15px; font-weight: 600; }
+  input, textarea { font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #CBD5E1; border-radius: 10px; width: 100%; }
+  input:focus, textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; }
+  .hp { position: absolute; left: -9999px; }
+  .form-small { font-size: 13px; color: var(--muted); }
+  .msg { font-size: 15px; font-weight: 600; padding: 12px 14px; border-radius: 10px; display: none; }
+  .msg.ok { display: block; background: #DCFCE7; color: #14532D; }
+  .msg.err { display: block; background: #FEE2E2; color: #7F1D1D; }
+
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; padding-top: 32px; padding-bottom: 32px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/">Fleet<span>Swiss</span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistung">Leistung</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#preise">Preise</a>
+      <a class="btn btn-red" href="#kontakt">Check anfragen</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="eyebrow">Fuhrpark-Check für Schweizer KMU</div>
+      <h1>Ihr Fuhrpark kostet mehr als nötig. Wir zeigen Ihnen, wo – in Franken.</h1>
+      <p>Für Firmen mit 10 bis 100 Fahrzeugen. Sie schicken uns Ihre Unterlagen, wir liefern einen klaren Bericht mit konkreten Sparpotenzialen. Festpreis, in 5 Arbeitstagen.</p>
+      <div class="btn-row">
+        <a class="btn btn-red" href="#kontakt">Fuhrpark-Check anfragen</a>
+        <a class="btn btn-ghost" href="#ablauf">So funktioniert es</a>
+      </div>
+    </div>
+    <aside class="example" aria-label="Beispiel aus dem Musterbericht">
+      <div class="small">Beispiel aus unserem Musterbericht (fiktive Firma)</div>
+      <div class="big">29'900 CHF</div>
+      <div style="color:#CBD5E1">Sparpotenzial pro Jahr bei einer Flotte mit 24 Fahrzeugen</div>
+      <ul>
+        <li>Ein kaum genutztes Poolfahrzeug: 9'600 CHF</li>
+        <li>Leasing-Kilometer falsch eingestellt: 8'400 CHF</li>
+        <li>Service und Reifen ohne Rahmenvertrag: 5'760 CHF</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="leistung" class="section">
+  <div class="wrap">
+    <div style="max-width:720px; display:flex; flex-direction:column; gap:12px; margin-bottom:40px">
+      <h2 style="font-size:40px">Was Sie bekommen</h2>
+      <p class="lead">Keine Theorie, sondern eine Liste mit Massnahmen, die Sie morgen umsetzen können.</p>
+    </div>
+    <div class="grid">
+      <div class="card feature"><div class="num">5–10</div><h3>Sparpotenziale in CHF</h3><p>Jede Massnahme mit Betrag pro Jahr und Aufwand.</p></div>
+      <div class="card feature"><div class="num">TCO</div><h3>Kosten pro Fahrzeug</h3><p>Leasing, Treibstoff, Service, Versicherung, Schäden – auf einen Blick.</p></div>
+      <div class="card feature"><div class="num">Fristen</div><h3>MFK, Leasingende, Reifen</h3><p>Was in den nächsten 12 Monaten fällig wird – bevor es teuer wird.</p></div>
+      <div class="card feature"><div class="num">60 Min.</div><h3>Besprechung</h3><p>Wir gehen den Bericht gemeinsam durch, per Video oder bei Ihnen vor Ort.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap preview-row">
+    <div class="preview-text">
+      <h2 style="font-size:40px">So sieht Ihr Bericht aus</h2>
+      <p class="lead">Zwei Seiten, die jede Geschäftsleitung in fünf Minuten versteht: was der Fuhrpark kostet, wo das Geld verloren geht und was Sie zuerst tun sollten.</p>
+      <p class="form-small" style="font-size:15px">Ausschnitt aus dem Musterbericht, fiktive Daten.</p>
+    </div>
+    <div class="preview-box" aria-hidden="true">
+      <div class="report">
+        <div class="r-head"><div class="logo" style="font-size:20px">Fleet<span>Swiss</span> <small style="font-weight:500;font-size:14px;color:#475569">Fuhrpark-Check</small></div><div class="meta">Musterbericht · fiktive Daten<br>Seite 1 von 2</div></div>
+        <div class="eyebrow" style="font-size:13px">Zusammenfassung</div>
+        <div class="r-title">Muster AG – 24 Fahrzeuge</div>
+        <div style="color:#475569;font-size:14px">18 Personenwagen, 6 Lieferwagen · Daten der letzten 12 Monate</div>
+        <div class="r-kpis">
+          <div><small>Fuhrparkkosten pro Jahr</small><b>300'000 CHF</b></div>
+          <div><small>Ø Kosten pro Fahrzeug</small><b>12'500 CHF</b></div>
+          <div class="dark"><small>Sparpotenzial pro Jahr</small><b>29'900 CHF</b></div>
+        </div>
+        <div style="font-size:18px;font-weight:700;margin-bottom:10px">Die 6 Massnahmen</div>
+        <div class="r-table">
+          <div class="r-row"><div>#</div><div>Massnahme</div><div>Aufwand</div><div class="chf">CHF / Jahr</div></div>
+          <div class="r-row"><b>1</b><div><b>Poolfahrzeug abbauen</b><span>1 Fahrzeug mit unter 6'000 km pro Jahr</span></div><div>gering</div><div class="chf">9'600</div></div>
+          <div class="r-row"><b>2</b><div><b>Leasing-Kilometer anpassen</b><span>7 Fahrzeuge fahren rund 8'000 km pro Jahr mehr als im Vertrag</span></div><div>gering</div><div class="chf">8'400</div></div>
+          <div class="r-row"><b>3</b><div><b>Rahmenvertrag Service und Reifen</b><span>Heute 5 Garagen ohne Flottenkonditionen</span></div><div>mittel</div><div class="chf">5'760</div></div>
+          <div class="r-row"><b>4</b><div><b>Flottenpolice statt Einzelpolicen</b><span>24 Einzelversicherungen bei 3 Versicherern</span></div><div>mittel</div><div class="chf">2'700</div></div>
+          <div class="r-row"><b>5</b><div><b>Schäden senken</b><span>Übergabeprotokoll und Schadenmeldung per App</span></div><div>mittel</div><div class="chf">2'000</div></div>
+          <div class="r-row"><b>6</b><div><b>Tankkarte mit Flottenrabatt</b><span>Rund 36'000 Liter pro Jahr, 4 Rappen pro Liter</span></div><div>gering</div><div class="chf">1'440</div></div>
+          <div class="r-row r-total"><div></div><div>Total Sparpotenzial</div><div></div><div class="chf" style="color:#C8102E">29'900</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ablauf" class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <h2 style="font-size:40px;margin-bottom:40px">So läuft der Check ab</h2>
+    <div class="steps">
+      <div class="step"><div class="step-no">1</div><h3>Unterlagen schicken</h3><p>Fahrzeugliste (Excel genügt), Leasingverträge, Tankkarten- und Werkstattrechnungen der letzten 12 Monate. Ein Besuch vor Ort ist nicht nötig.</p></div>
+      <div class="step"><div class="step-no">2</div><h3>Wir werten aus</h3><p>Mit digitalen Werkzeugen und über 15 Jahren Praxis in Fuhrpark, Einkauf und Logistik.</p></div>
+      <div class="step"><div class="step-no">3</div><h3>Bericht und Besprechung</h3><p>Nach 5 Arbeitstagen erhalten Sie den Bericht. Danach entscheiden Sie, was Sie umsetzen – allein oder mit uns.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="preise" class="section">
+  <div class="wrap">
+    <h2 style="font-size:40px;margin-bottom:40px">Festpreise</h2>
+    <div class="grid">
+      <div class="price card">
+        <h3>Kompakt</h3><div class="for">bis 20 Fahrzeuge</div>
+        <div class="amount">890.– <small>CHF</small></div>
+        <ul><li>Bericht mit Sparpotenzialen</li><li>60 Min. Besprechung per Video</li></ul>
+      </div>
+      <div class="price dark">
+        <h3>Standard</h3><div class="for">21 bis 100 Fahrzeuge</div>
+        <div class="amount">1'690.– <small>CHF</small></div>
+        <ul><li>Bericht mit Sparpotenzialen</li><li>60 Min. Besprechung per Video</li><li>Fristen-Radar für 12 Monate</li></ul>
+      </div>
+      <div class="price card">
+        <h3>Gross</h3><div class="for">über 100 Fahrzeuge</div>
+        <div class="amount">ab 2'890.– <small>CHF</small></div>
+        <ul><li>Umfang nach Absprache</li><li>Besprechung vor Ort inklusive</li></ul>
+      </div>
+    </div>
+    <div class="card addon">
+      <div><b>Besprechung bei Ihnen vor Ort</b><br><span style="color:var(--muted)">Präsentation des Berichts für Geschäftsleitung oder Team</span></div>
+      <div style="font-size:24px;font-weight:800">+ 390.– CHF</div>
+    </div>
+    <p class="note">Alle Preise exkl. MWST. Alle Angaben vertraulich, Ihre Daten werden nach Abschluss gelöscht.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap" style="max-width:840px">
+    <h2 style="font-size:36px;margin-bottom:24px">Häufige Fragen</h2>
+    <details><summary>Müssen Sie zu uns in die Firma kommen?</summary><p>Nein. Die Analyse machen wir anhand Ihrer Unterlagen. Die Besprechung findet per Video statt – oder auf Wunsch bei Ihnen vor Ort.</p></details>
+    <details><summary>Welche Unterlagen brauchen Sie?</summary><p>Eine Fahrzeugliste, Leasing- oder Kaufverträge, Tankkarten-Abrechnungen sowie Werkstatt- und Versicherungsrechnungen der letzten 12 Monate. Fehlt etwas, sagen wir Ihnen, was wir noch brauchen.</p></details>
+    <details><summary>Verkaufen Sie Leasing oder Fahrzeuge?</summary><p>Nein. Wir sind unabhängig und verdienen nichts an Leasingverträgen, Versicherungen oder Garagen.</p></details>
+    <details><summary>Was, wenn wir die Massnahmen nicht selbst umsetzen wollen?</summary><p>Dann übernehmen wir die Umsetzung zu einem Festpreis, den wir Ihnen nach dem Check offerieren.</p></details>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div class="contact-text">
+      <h2 style="font-size:40px">Wie viel kostet Ihr Fuhrpark zu viel?</h2>
+      <p>Schreiben Sie uns kurz, wie viele Fahrzeuge Sie haben. Sie hören innert 24 Stunden von uns.</p>
+      <p style="color:#fff">Oder direkt per E-Mail: <a href="mailto:info@fleetswiss.ch">info@fleetswiss.ch</a></p>
+    </div>
+    <form id="anfrage" novalidate>
+      <div class="field"><label for="firma">Firma</label><input id="firma" name="firma" type="text" autocomplete="organization" required maxlength="200"></div>
+      <div class="field-row">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="200"></div>
+        <div class="field"><label for="anzahl">Anzahl Fahrzeuge</label><input id="anzahl" name="anzahl" type="number" min="1" max="10000" inputmode="numeric"></div>
+      </div>
+      <div class="field"><label for="email">E-Mail</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+      <div class="field"><label for="nachricht">Nachricht (optional)</label><textarea id="nachricht" name="nachricht" rows="3" maxlength="2000"></textarea></div>
+      <!-- Spam-Falle: Menschen sehen dieses Feld nicht, Bots füllen es aus -->
+      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn-red" type="submit" id="senden">Fuhrpark-Check anfragen</button>
+      <div class="msg" id="meldung" role="status" aria-live="polite"></div>
+      <p class="form-small">Ihre Angaben verwenden wir nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>FleetSwiss · ein Angebot der Alpine Service Switzerland GmbH · Baarermattstrasse 8b, 6340 Baar</div>
+    <div style="display:flex;gap:20px"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></div>
+  </div>
+</footer>
+
+<script src="/js/config.js" defer></script>
+<script src="/js/fuhrpark-check.js" defer></script>
+</body>
+</html>

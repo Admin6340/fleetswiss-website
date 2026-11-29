@@ -36,6 +36,14 @@ server {
     }
 
     # 3. /kontakt -> /#kontakt
+    # This route also works in the optional container mode without a directory redirect loop.
+    location = /fuhrpark-check {
+        try_files /fuhrpark-check/index.html =404;
+    }
+    location = /fuhrpark-check/ {
+        return 301 /fuhrpark-check$is_args$args;
+    }
+
     location = /kontakt {
         return 301 /#kontakt;
     }
